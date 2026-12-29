@@ -1,0 +1,8 @@
+# From the A07 5G 6.18 Module.symvers
+bus_find_device 99957b0f
+device_match_name d3d4811a
+platform_bus_type 2b9a0edc
+register_kprobe 100f01ea
+register_kretprobe 710472dd
+unregister_kprobe 7ec06b6b
+unregister_kretprobe 95fbdc3e

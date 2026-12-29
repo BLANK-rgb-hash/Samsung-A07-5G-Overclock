@@ -1,0 +1,6 @@
+id=oc_mt6835_a07
+name=OC MT6835 (A07 5G)
+version=1.0.0
+versionCode=1
+author=author
+description=GPU and CPU overclock for Galaxy A07 5G (MT6835), Linux 6.18. Untested on hardware; starts at stock clocks.
